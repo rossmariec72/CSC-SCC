@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC39_RBOOK_FLIGHT_ENV_VARIABLE</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>10fac5a3-d8f1-4234-b183-7e48ede6ab3e</testCaseGuid>
+</TestCaseEntity>

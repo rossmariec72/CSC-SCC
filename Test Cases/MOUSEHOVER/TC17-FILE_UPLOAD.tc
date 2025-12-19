@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC17-FILE_UPLOAD</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ee5ac40-a644-4a88-be14-b2ed03f65bc5</testCaseGuid>
+</TestCaseEntity>

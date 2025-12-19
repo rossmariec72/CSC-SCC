@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS03-DDT-CSV</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>523ab2ad-0897-45cd-a815-09161a361f9b</testSuiteGuid>
+   <testCaseLink>
+      <guid>4ae5074f-6344-4450-9362-1c054c0cf5a8</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/BANK-APP/TC39-FEEDBACK</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>216d9e4c-f5d9-4824-aa6b-9f6704ab738b</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/DF03-FEEDBACK-CSV</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>216d9e4c-f5d9-4824-aa6b-9f6704ab738b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>varURL</value>
+         <variableId>20d9e630-493d-4b61-b7d9-dd08a832a0ab</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>216d9e4c-f5d9-4824-aa6b-9f6704ab738b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>varName</value>
+         <variableId>f2b29ce0-f1b5-4586-88dd-22888f287be3</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>216d9e4c-f5d9-4824-aa6b-9f6704ab738b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>varEmail</value>
+         <variableId>4803eefa-864c-4b10-a0a6-85e92b6d8c01</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>216d9e4c-f5d9-4824-aa6b-9f6704ab738b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>varSubject</value>
+         <variableId>66067446-cdd3-4d68-ba3d-a45a56546749</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>216d9e4c-f5d9-4824-aa6b-9f6704ab738b</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>varComment</value>
+         <variableId>d1ce5e4f-4549-4b8f-9a26-bab28e872dcf</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

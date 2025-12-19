@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC43-GMAIL</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>303d781f-02aa-41fd-a22f-1b636d0698c5</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e1503681-05d4-468b-860b-205985bf9cd5</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e1503681-05d4-468b-860b-205985bf9cd5</id>
+      <masked>false</masked>
+      <name>varPWD</name>
+   </variable>
+</TestCaseEntity>

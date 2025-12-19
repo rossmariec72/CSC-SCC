@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC20-FORGET_PWD</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c6adc54e-8747-4b0b-98f1-a683dc3697c9</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC40-LOGIN-LISTENERS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1aa67ba6-d55d-4586-9cdc-c323a635765e</testCaseGuid>
+</TestCaseEntity>

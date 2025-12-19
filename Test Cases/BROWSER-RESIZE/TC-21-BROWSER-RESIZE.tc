@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-21-BROWSER-RESIZE</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9f340b16-68fe-4bf4-8c70-2d92e76ccb68</testCaseGuid>
+</TestCaseEntity>

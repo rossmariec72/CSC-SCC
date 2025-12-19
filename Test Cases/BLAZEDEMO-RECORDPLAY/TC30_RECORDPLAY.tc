@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC30_RECORDPLAY</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>74ad5fbc-1e9e-441c-80dc-f39ac5bb3ce2</testCaseGuid>
+</TestCaseEntity>

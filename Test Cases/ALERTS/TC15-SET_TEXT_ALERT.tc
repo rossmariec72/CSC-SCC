@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC15-SET_TEXT_ALERT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>995cfccf-ffab-44a7-8837-8d54ca543acc</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC02-Multiple-Navigations</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>323580b9-3573-4ccb-8181-ddc436e7eb43</testCaseGuid>
+</TestCaseEntity>

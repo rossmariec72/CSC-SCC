@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>REGISTER-NEW-USER</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3f4317ec-d0df-439e-8eec-2f15c61c96a8</testCaseGuid>
+</TestCaseEntity>

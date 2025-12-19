@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC09-TABS-NAVIGATION - CLOSE</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f75701de-4f80-47a4-a792-0429981815bf</testCaseGuid>
+</TestCaseEntity>

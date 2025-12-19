@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC05-Book-Appointement ERREUR</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ba661c51-1a46-430e-91c3-8e4df89527ba</testCaseGuid>
+</TestCaseEntity>

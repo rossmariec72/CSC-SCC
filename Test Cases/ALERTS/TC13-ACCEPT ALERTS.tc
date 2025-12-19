@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC13-ACCEPT ALERTS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>484066de-3998-48dd-8232-5a7fe56d7705</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC14_DISMISS_ALERTS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>99137dcb-4ac1-4f1d-b9bd-dbf7abe5acf1</testCaseGuid>
+</TestCaseEntity>
